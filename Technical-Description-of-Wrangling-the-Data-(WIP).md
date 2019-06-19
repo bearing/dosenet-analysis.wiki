@@ -3,16 +3,25 @@ I think anyone trying to understand the DoseNet code base or even our data will 
 ## Getting Data from the DoseNet Server
 
 This is the easiest part of the pipeline. The data can be downloaded simply by navigating to the [downloads page](https://radwatch.berkeley.edu/dosenet/downloads), selecting a location, and then clicking on the links that helpfully say “Click here to download”. You can automate this using [Python and selenium](https://stackoverflow.com/questions/7867537/selenium-python-drop-down-menu-option-value) although I did not do it because I was scared of webscraping back when I did it. I just manually downloaded the files, and there aren’t too many files, so it was fine.
+
 The data comes in `.csv` format. For anyone who does not know what that is, _CSV_ stands for “comma separated values”, and it is a format to store data in which tables are stored with elements in the same row separated by commas and rows are separated by newline characters. For example, the table
 
 +---------+-----------+
+
 |  Fruit  | Price ($) |
+
 +---------+-----------+
+
 | Apples  |    1.89   |
+
 +---------+-----------+
+
 | Oranges |    3.99   |
+
 +---------+-----------+
+
 | Kiwis   |    2.89   |
+
 +---------+-----------+
 
 will be stored as follows:
